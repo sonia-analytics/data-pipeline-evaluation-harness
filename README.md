@@ -1,3 +1,9 @@
+# Automated Evaluation Harness & Pipeline Management
+
+**Author:** Sonia Mannepuli  
+**Date:** August 2026  
+**Repository:** `consumer-risk-fraud-analytics`  
+
 # Data Pipeline Evaluation Harness & CI/CD Orchestration
 
 Automated Python ingestion pipelines, text-to-SQL benchmark evaluation harnesses, and CI/CD quality gates using GitHub Actions.
